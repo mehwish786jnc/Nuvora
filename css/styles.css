@@ -1090,7 +1090,7 @@ p { margin: 0 0 1em; color: var(--text-soft); }
   position: absolute; top: -16px; left: 24px;
   height: 32px;
   padding: 0 28px 0 14px;
-  background: #4F8CFF;
+  background: var(--accent);
   color: #fff;
   display: inline-flex; align-items: center;
   font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 1rem;
@@ -1104,7 +1104,7 @@ p { margin: 0 0 1em; color: var(--text-soft); }
   width: 0; height: 0;
   border-top: 16px solid transparent;
   border-bottom: 16px solid transparent;
-  border-left: 16px solid #4F8CFF;
+  border-left: 16px solid var(--accent);
 }
 
 /* ---------- Pricing ---------- */
@@ -1548,6 +1548,7 @@ textarea.form-control { resize: vertical; min-height: 130px; }
   .hero-visual { margin-top: 30px; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .process-grid { grid-template-columns: repeat(2, 1fr); }
   .contact-grid { grid-template-columns: 1fr; }
   .service-row { grid-template-columns: 1fr; gap: 30px; margin-bottom: 60px; }
   .service-row:nth-child(even) .service-visual { order: 0; }
@@ -1576,6 +1577,8 @@ textarea.form-control { resize: vertical; min-height: 130px; }
   .nav-cta .btn { display: none; }
   .section { padding: 72px 0; }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr; }
+  .process-grid .process-card:last-child:nth-child(3n - 2) { grid-column: auto; }
   .timeline::before { left: 20px; }
   .timeline-item { width: 100%; left: 0 !important; text-align: left !important; padding-left: 52px; padding-right: 0; }
   .timeline-item::before { left: 12px !important; right: auto !important; }
