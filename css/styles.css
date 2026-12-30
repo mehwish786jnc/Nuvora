@@ -1124,6 +1124,23 @@ p { margin: 0 0 1em; color: var(--text-soft); }
 .price-note b { color: var(--primary); font-weight: 700; }
 .pricing-card.popular .price-note { color: rgba(255,255,255,0.75); border-bottom-color: rgba(255,255,255,0.2); }
 .pricing-card.popular .price-note b { color: #fff; }
+.note-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 28px 26px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s;
+}
+.note-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+.note-card .note-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 46px; height: 46px; border-radius: 12px; margin-bottom: 16px;
+  background: var(--gradient-blue); color: #fff;
+}
+.note-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.note-card p { font-size: 0.92rem; line-height: 1.65; color: var(--text-muted); }
+.note-card p b { color: var(--primary); font-weight: 700; }
 .plan-features { margin-bottom: 26px; flex: 1; }
 .plan-features li {
   display: flex; align-items: flex-start; gap: 10px;
