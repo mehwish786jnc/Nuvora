@@ -1101,9 +1101,8 @@ p { margin: 0 0 1em; color: var(--text-soft); }
   background: linear-gradient(150deg, #0B1020, #1e293b);
   color: #fff;
   border-color: transparent;
-  transform: scale(1.03);
 }
-.pricing-card.popular:hover { transform: scale(1.03) translateY(-8px); }
+.pricing-card.popular:hover { transform: translateY(-8px); }
 .pricing-card.popular h3, .pricing-card.popular .price { color: #fff; }
 .pricing-card.popular p, .pricing-card.popular li { color: rgba(255,255,255,0.8); }
 .plan-badge {
@@ -1116,10 +1115,10 @@ p { margin: 0 0 1em; color: var(--text-soft); }
 .pricing-card .plan-desc { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 18px; }
 .price { font-family: 'Playfair Display', serif; font-size: 2.4rem; font-weight: 800; color: var(--primary); margin-bottom: 22px; }
 .price small { font-size: 0.9rem; font-weight: 500; color: var(--text-muted); font-family: 'Inter'; }
-.price.range { font-size: 1.85rem; line-height: 1.1; }
-.price.range small { font-size: 1.15rem; font-weight: 700; color: var(--primary); font-family: 'Playfair Display', serif; white-space: nowrap; }
-.price .from-label { display: block; font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
-.pricing-card.popular .price.range small { color: #fff; }
+.price.range { font-size: 1.35rem; line-height: 1.25; }
+.price.range .amount { display: block; }
+.price .from-label { display: block; font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+.pricing-card.popular .price.range .amount { color: #fff; }
 .pricing-card.popular .price .from-label { color: rgba(255,255,255,0.7); }
 .price-note { font-size: 0.82rem; line-height: 1.5; color: var(--text-muted); margin: -10px 0 22px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,0.07); }
 .price-note b { color: var(--primary); font-weight: 700; }
