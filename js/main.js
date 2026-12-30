@@ -186,7 +186,7 @@
       var BOT_RESPONSES = [
         {
           match: /price|pricing|cost|how much|plan|starter|business|premium/i,
-          reply: "We have three plans: <b>Starter ₹25,000</b> (1 landing page), <b>Business ₹45,000</b> (5–8 pages + CMS), and <b>Premium ₹80,000</b> (custom web app). We also do custom scoping — <a href=\"pricing.html\">see full pricing</a>.",
+          reply: "Our pricing is flexible and starts small: <b>Starter ₹10k–₹25k</b> (landing page), <b>Business ₹25k–₹60k</b> (5–8 pages + CMS), and <b>Premium ₹60k–₹1.5L</b> (custom web app). You only pay for what you need — <a href=\"pricing.html\">see full pricing</a>.",
           quick: ["How long does it take?", "What's included?", "Talk to someone"]
         },
         {
