@@ -7,26 +7,26 @@
 
 /* ---------- Design Tokens (High-Fidelity Claymorphism) ---------- */
 :root {
-  --primary: #332F3A;
-  --secondary: #4C2A85;
-  --accent: #7C3AED;
-  --accent-alt: #DB2777;
-  --highlight: #0EA5E9;
-  --success: #10B981;
-  --warning: #F59E0B;
-  --bg: #F4F1FA;
+  --primary: #4A3F66;
+  --secondary: #6D54C8;
+  --accent: #8B5CF6;
+  --accent-alt: #EC6BB0;
+  --highlight: #38BDF8;
+  --success: #34D399;
+  --warning: #FBBF24;
+  --bg: #F8F6FD;
   --card: #FFFFFF;
-  --text: #332F3A;
-  --text-soft: #4A4650;
-  --text-muted: #635F69;
-  --border: rgba(124, 58, 237, 0.12);
+  --text: #3F3A52;
+  --text-soft: #5B5570;
+  --text-muted: #817B93;
+  --border: rgba(139, 92, 246, 0.10);
 
-  --gradient-blue: linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%);
-  --gradient-candy: linear-gradient(135deg, #DB2777 0%, #7C3AED 55%, #0EA5E9 100%);
-  --gradient-mesh: radial-gradient(at 20% 20%, rgba(124, 58, 237, 0.18) 0px, transparent 50%),
-                   radial-gradient(at 80% 10%, rgba(219, 39, 119, 0.16) 0px, transparent 50%),
-                   radial-gradient(at 75% 75%, rgba(14, 165, 233, 0.16) 0px, transparent 50%),
-                   radial-gradient(at 15% 85%, rgba(167, 139, 250, 0.18) 0px, transparent 50%);
+  --gradient-blue: linear-gradient(135deg, #B79CF5 0%, #8B5CF6 100%);
+  --gradient-candy: linear-gradient(135deg, #C77BD4 0%, #9B7DF2 55%, #8A78EA 100%);
+  --gradient-mesh: radial-gradient(at 20% 20%, rgba(139, 92, 246, 0.10) 0px, transparent 50%),
+                   radial-gradient(at 80% 10%, rgba(236, 107, 176, 0.09) 0px, transparent 50%),
+                   radial-gradient(at 75% 75%, rgba(56, 189, 248, 0.09) 0px, transparent 50%),
+                   radial-gradient(at 15% 85%, rgba(196, 181, 253, 0.12) 0px, transparent 50%);
 
   /* Clay shadow stacks: soft colored drop + top-left highlight + inner rim lights */
   --shadow-sm:
@@ -1349,8 +1349,8 @@ textarea.form-control { resize: vertical; min-height: 130px; }
 
 /* ---------- Footer ---------- */
 .footer {
-  background: linear-gradient(160deg, #4C2A85 0%, #2D1B4E 100%);
-  color: rgba(255,255,255,0.7);
+  background: linear-gradient(160deg, #8B6FD6 0%, #6D54C8 100%);
+  color: rgba(255,255,255,0.78);
   padding: 70px 0 30px;
 }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.4fr; gap: 40px; margin-bottom: 50px; }
