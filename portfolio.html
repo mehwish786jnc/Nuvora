@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Nuvora</title>
+  <meta name="description" content="Browse Nuvora's portfolio of websites, apps, and AI products across corporate, healthcare, education, real estate, restaurant, and e-commerce industries." />
+  <meta name="theme-color" content="#0B1020" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="preloader"><div class="loader-mark">N</div></div>
+
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="Primary">
+      <a href="index.html" class="brand"><span class="brand-mark">N</span> Nuvora</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-bg"></div>
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <div class="container">
+        <p class="breadcrumb" data-reveal><a href="index.html">Home</a> / Portfolio</p>
+        <span class="eyebrow" data-reveal>Our Work</span>
+        <h1 data-reveal data-delay="1">Projects that <span class="gradient-text">deliver results</span></h1>
+        <p data-reveal data-delay="2">A curated selection of the products, platforms, and experiences we've built for clients worldwide.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filters -->
+        <div class="filters" data-reveal>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="corporate">Corporate</button>
+          <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+          <button class="filter-btn" data-filter="education">Education</button>
+          <button class="filter-btn" data-filter="realestate">Real Estate</button>
+          <button class="filter-btn" data-filter="restaurant">Restaurant</button>
+          <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="portfolio-item" data-category="corporate" data-reveal>
+            <div class="portfolio-thumb p-grad-1">
+              <span class="thumb-label">Vertex Labs</span>
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <div class="m-title"></div>
+                  <div class="m-line w80"></div>
+                  <div class="m-btn"></div>
+                  <div class="m-row"><span class="m-block tint"></span><span class="m-block"></span><span class="m-block"></span></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Corporate</span><h3>Vertex Labs Site</h3><p>Next.js · Framer Motion · CMS. A corporate rebrand that lifted leads by 60%.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="healthcare" data-reveal data-delay="1">
+            <div class="portfolio-thumb p-grad-2">
+              <span class="thumb-label">MediCare+</span>
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <div class="m-pill"><i></i><i></i><i></i></div>
+                  <div class="m-row"><span class="m-block tint"></span><span class="m-block"></span></div>
+                  <div class="m-line w80"></div>
+                  <div class="m-line w60"></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Healthcare</span><h3>MediCare+ Platform</h3><p>React · Telehealth · Scheduling. Secure patient portal serving 50k users.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="education" data-reveal data-delay="2">
+            <div class="portfolio-thumb p-grad-3">
+              <span class="thumb-label">EduSpark</span>
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <span class="m-block tint" style="height:56px"></span>
+                  <div class="m-line w80"></div>
+                  <div class="m-line w60"></div>
+                  <div class="m-pill"><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Education</span><h3>EduSpark LMS</h3><p>SaaS · Video · Gamification. Learning platform with 30% higher completion.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="realestate" data-reveal>
+            <div class="portfolio-thumb p-grad-4">
+              <span class="thumb-label">Nestly</span>
+              <div class="mock map">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <div class="m-map"><span class="m-pin"></span></div>
+                  <div class="m-line w60"></div>
+                  <div class="m-line w40"></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Real Estate</span><h3>Nestly Listings</h3><p>Maps · Search · 3D tours. Property marketplace with instant filters.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="restaurant" data-reveal data-delay="1">
+            <div class="portfolio-thumb p-grad-5">
+              <span class="thumb-label">Forkful</span>
+              <div class="mock phone">
+                <div class="m-notch"></div>
+                <div class="mock-body">
+                  <div class="m-avatar"></div>
+                  <div class="m-line w80"></div>
+                  <div class="m-line w60"></div>
+                  <div class="m-btn"></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Restaurant</span><h3>Forkful Ordering</h3><p>PWA · Payments · Loyalty. Online ordering that tripled repeat orders.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="ecommerce" data-reveal data-delay="2">
+            <div class="portfolio-thumb p-grad-6">
+              <span class="thumb-label">Trendly</span>
+              <div class="mock store">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <div class="m-grid"><span class="m-prod tint"></span><span class="m-prod"></span><span class="m-prod"></span><span class="m-prod"></span><span class="m-prod tint"></span><span class="m-prod"></span></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">E-commerce</span><h3>Trendly Store</h3><p>Shopify Plus · AI search. Fashion store with AI-powered recommendations.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="corporate" data-reveal>
+            <div class="portfolio-thumb p-grad-3">
+              <span class="thumb-label">Orbital</span>
+              <div class="mock dash">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <div class="m-side"><i></i><i></i><i></i><i></i></div>
+                  <div class="m-main">
+                    <div class="m-title"></div>
+                    <div class="m-chart"><span style="height:40%"></span><span style="height:70%"></span><span style="height:55%"></span><span style="height:90%"></span><span style="height:65%"></span></div>
+                    <div class="m-row"><span class="m-block tint"></span><span class="m-block"></span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Corporate</span><h3>Orbital Analytics</h3><p>Dashboard · Charts · Auth. Enterprise data platform for a SaaS scale-up.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="ecommerce" data-reveal data-delay="1">
+            <div class="portfolio-thumb p-grad-1">
+              <span class="thumb-label">Lumina Shop</span>
+              <div class="mock store">
+                <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+                <div class="mock-body">
+                  <div class="m-grid"><span class="m-prod"></span><span class="m-prod tint"></span><span class="m-prod"></span><span class="m-prod tint"></span><span class="m-prod"></span><span class="m-prod"></span></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">E-commerce</span><h3>Lumina Shop</h3><p>Headless · Stripe · CMS. Beauty brand store with a 45% conversion boost.</p></div>
+          </article>
+
+          <article class="portfolio-item" data-category="healthcare" data-reveal data-delay="2">
+            <div class="portfolio-thumb p-grad-2">
+              <span class="thumb-label">VitalTrack</span>
+              <div class="mock phone">
+                <div class="m-notch"></div>
+                <div class="mock-body">
+                  <div class="m-avatar"></div>
+                  <div class="m-chart" style="margin-top:8px"><span style="height:50%"></span><span style="height:80%"></span><span style="height:60%"></span><span style="height:95%"></span></div>
+                  <div class="m-line w80"></div>
+                </div>
+              </div>
+              <div class="portfolio-overlay"><a href="#" class="btn btn-primary">Visit Project</a></div>
+            </div>
+            <div class="portfolio-body"><span class="tag">Healthcare</span><h3>VitalTrack App</h3><p>Mobile · AI · Wearables. Health monitoring app with AI insights.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case study highlight -->
+    <section class="section" style="background:#fff;">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Case Study</span>
+          <h2>How we grew EduSpark 3×</h2>
+          <p>A deep dive into design, engineering, and the results that followed.</p>
+        </div>
+        <div class="grid grid-2" style="align-items:center;gap:46px;">
+          <div class="service-visual p-grad-3" data-reveal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10 12 4 2 10l10 6 10-6zM6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+          <div data-reveal data-delay="1">
+            <p>EduSpark came to us with a clunky learning platform and stalling growth. We redesigned the entire experience, rebuilt the frontend on Next.js, and added gamification plus AI-powered study recommendations.</p>
+            <div class="grid grid-3 stats-grid" style="margin-top:24px;">
+              <div class="stat-block"><strong data-count="3" data-suffix="×">0</strong><span>User Growth</span></div>
+              <div class="stat-block"><strong data-count="30" data-suffix="%">0</strong><span>More Completions</span></div>
+              <div class="stat-block"><strong data-count="0.5" data-suffix="s">0</strong><span>Load Time</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">The Transformation</span>
+          <h2>Before &amp; after</h2>
+        </div>
+        <div class="grid grid-2" data-reveal>
+          <div class="card">
+            <span class="tag" style="background:rgba(148,163,184,0.15);color:#64748B;">Before</span>
+            <h3 style="margin-top:12px;">Slow &amp; outdated</h3>
+            <p>4.2s load time · High bounce rate · Poor mobile experience · No clear conversion path.</p>
+          </div>
+          <div class="card">
+            <span class="tag">After</span>
+            <h3 style="margin-top:12px;">Fast &amp; delightful</h3>
+            <p>0.5s load time · +182% traffic · Flawless on every device · Clear, converting journeys.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container" data-reveal>
+        <div class="cta-banner">
+          <h2>Your project could be next.</h2>
+          <p>Let's create something your users will love and your competitors will envy.</p>
+          <a href="contact.html" class="btn btn-primary btn-lg">Start Your Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project detail modal -->
+  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" aria-hidden="true">
+    <div class="project-dialog">
+      <button class="project-modal-close" id="projectModalClose" aria-label="Close preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="project-preview">
+        <div class="preview-bar">
+          <i></i><i></i><i></i>
+          <div class="preview-url" id="pmUrl">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <span>https://</span>
+          </div>
+        </div>
+        <div class="preview-canvas" id="pmCanvas"></div>
+      </div>
+      <div class="project-info">
+        <span class="tag" id="pmTag">Project</span>
+        <h2 id="pmTitle">Project</h2>
+        <p class="lead" id="pmDesc"></p>
+        <div class="project-tech" id="pmTech"></div>
+        <div class="project-metrics" id="pmMetrics"></div>
+        <div class="project-actions">
+          <a href="contact.html" class="btn btn-primary">Start a Similar Project</a>
+          <button type="button" class="btn btn-ghost" id="pmClose2">Close Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <button class="back-to-top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <div class="chat-widget">
+    <div class="chat-panel">
+      <div class="chat-header">
+        <div class="chat-header-avatar">N</div>
+        <div class="chat-header-info"><strong>Nuvora Assistant</strong><span>Ask me anything</span></div>
+      </div>
+      <div class="chat-body"></div>
+      <div class="chat-quick-replies"></div>
+      <div class="chat-input"><input type="text" placeholder="Type a message…" aria-label="Chat message" /><button>Send</button></div>
+    </div>
+    <button class="chat-toggle" aria-label="Open chat"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></svg></button>
+  </div>
+
+  <div class="cookie-banner">
+    <p>We use cookies to enhance your experience and analyze traffic. By continuing, you agree to our cookie policy.</p>
+    <div class="cookie-actions"><button class="btn btn-ghost" data-cookie>Decline</button><button class="btn btn-primary" data-cookie>Accept</button></div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
