@@ -5,7 +5,7 @@
     '<div class="container">' +
       '<div class="footer-grid">' +
         '<div>' +
-          '<a href="index.html" class="brand"><span class="brand-mark">N</span> Nuvora</a>' +
+          '<a href="index.html" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 3c.8 5 3 7.2 8 8-5 .8-7.2 3-8 8-.8-5-3-7.2-8-8 5-.8 7.2-3 8-8Z"/><circle cx="19" cy="5" r="2"/></svg></span> Nuvora</a>' +
           '<p class="foot-about">We design and build premium websites, AI applications, and digital products that help ambitious businesses grow faster.</p>' +
           '<div class="social-icons">' +
             '<a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4 4 0 0 0-6.8 3.6A11.3 11.3 0 0 1 3.9 4.6a4 4 0 0 0 1.2 5.3c-.6 0-1.2-.2-1.8-.5a4 4 0 0 0 3.2 3.9c-.5.1-1.1.2-1.7.1a4 4 0 0 0 3.7 2.8A8 8 0 0 1 2 18.1 11.3 11.3 0 0 0 8.1 20c7.4 0 11.5-6.2 11.5-11.5v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a>' +
