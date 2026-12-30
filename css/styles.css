@@ -1121,6 +1121,10 @@ p { margin: 0 0 1em; color: var(--text-soft); }
 .price .from-label { display: block; font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
 .pricing-card.popular .price.range small { color: #fff; }
 .pricing-card.popular .price .from-label { color: rgba(255,255,255,0.7); }
+.price-note { font-size: 0.82rem; line-height: 1.5; color: var(--text-muted); margin: -10px 0 22px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,0.07); }
+.price-note b { color: var(--primary); font-weight: 700; }
+.pricing-card.popular .price-note { color: rgba(255,255,255,0.75); border-bottom-color: rgba(255,255,255,0.2); }
+.pricing-card.popular .price-note b { color: #fff; }
 .plan-features { margin-bottom: 26px; flex: 1; }
 .plan-features li {
   display: flex; align-items: flex-start; gap: 10px;
