@@ -201,7 +201,7 @@
         },
         {
           match: /team|who|founder|mehwish|shruthi|people/i,
-          reply: "Nuvora is a 2-founder studio — <b>Mehwish Sultana</b> handles design &amp; development, and <b>Shruthi N</b> handles marketing, hosting &amp; operations. Every project gets our personal attention.",
+          reply: "Nuvora is an independent studio founded and run by <b>Mehwish Sultana</b>, who handles everything from design and development to delivery and support. Every project gets personal, senior attention.",
           quick: ["What do you build?", "What are your prices?", "Talk to someone"]
         },
         {
@@ -211,7 +211,7 @@
         },
         {
           match: /contact|email|phone|whatsapp|reach|talk|speak|call/i,
-          reply: "You can reach us at <b>nuvoradigital.blr@gmail.com</b> or call <b>+91 91480 86993</b>. We typically respond within a few hours on working days.",
+          reply: "You can reach us at <b>nuvoradigital.blr@gmail.com</b> or call <b>+91 99019 56907</b>. We typically respond within a few hours on working days.",
           quick: ["What do you build?", "What are your prices?", "Book a consultation"]
         },
         {
