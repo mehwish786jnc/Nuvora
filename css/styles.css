@@ -1301,8 +1301,8 @@ textarea.form-control { resize: vertical; min-height: 130px; }
   overflow: hidden;
 }
 .page-hero .hero-bg { opacity: 0.7; }
-.page-hero h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 800; }
-.page-hero p { font-size: 1.15rem; max-width: 620px; margin: 0 auto; color: var(--text-soft); }
+.page-hero h1 { font-size: clamp(1.7rem, 7vw, 3.8rem); font-weight: 800; overflow-wrap: break-word; }
+.page-hero p { font-size: 1.15rem; max-width: 620px; margin: 0 auto; color: var(--text-soft); overflow-wrap: break-word; }
 .breadcrumb { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 14px; }
 .breadcrumb a:hover { color: var(--accent); }
 
@@ -1592,6 +1592,9 @@ textarea.form-control { resize: vertical; min-height: 130px; }
   .hero-stats { gap: 24px; }
   .testimonial-card { padding: 30px 22px; }
   .float-card { display: none; }
+  .page-hero h1 { font-size: 1.75rem; }
+  .page-hero p { font-size: 1rem; }
+  .section-head h2 { font-size: 1.7rem; }
 }
 
 /* ---------- Reduced motion ---------- */
